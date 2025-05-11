@@ -32,7 +32,7 @@ Het Vlammend Varken is een innovatief barbecue- en grillrestaurant, waar duurzaa
 ## 👨‍💻 Opdrachtnemer/projectgroep
 De projectgroep “NBM Solutions” is verantwoordelijk voor het ontwikkelen van een toekomstbestendige digitale oplossing die aansluit bij de duurzame visie van het Vlammend Varken. ...
 
-## Waarom wil de opdrachtgever dit project?
+## 🤔 Waarom wil de opdrachtgever dit project?
 De opdrachtgever wil inspelen op de inefficiënties in de huidige werkwijze, zoals handmatige bestellingen, afrekeningen en voorraadbeheer. Met een geplande verbouwing in het vooruitzicht is dit hét moment om ook de digitale processen te vernieuwen. Door digitalisering wil men:
 -	De gastbeleving verbeteren;
 -	Processen efficiënter maken;
