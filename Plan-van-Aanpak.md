@@ -34,7 +34,7 @@ De projectgroep “NBM Solutions” is verantwoordelijk voor het ontwikkelen van
 
 ## Waarom wil de opdrachtgever dit project?
 De opdrachtgever wil inspelen op de inefficiënties in de huidige werkwijze, zoals handmatige bestellingen, afrekeningen en voorraadbeheer. Met een geplande verbouwing in het vooruitzicht is dit hét moment om ook de digitale processen te vernieuwen. Door digitalisering wil men:
-•	De gastbeleving verbeteren;
-•	Processen efficiënter maken;
-•	Voedselverspilling verder terugdringen;
-•	Nauwer samenwerken met leveranciers.
+-	De gastbeleving verbeteren;
+-	Processen efficiënter maken;
+-	Voedselverspilling verder terugdringen;
+-	Nauwer samenwerken met leveranciers.
