@@ -52,4 +52,4 @@ De oplossing moet bijdragen aan de duurzaamheidsdoelstellingen van het restauran
 ---
 
 > 📌 Laatste update: 10 mei 2025  
-> 📋 Aangemaakt door: Noureddin Alkeswani
+> 📋 Aangemaakt door: NBM Solutions Group
