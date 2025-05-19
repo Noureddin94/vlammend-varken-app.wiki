@@ -104,7 +104,7 @@ Opdeling in sprints, Agile aanpak met regelmatige evaluaties
 
 ## 📅 Projectplanning
 
-(Projectplanning in Gantt of Trello zichtbaar maken)
+(Projectplanning zichtbaar gemaakt in Jira)
 
 ## ⚠️ Risicoanalyse & succesfactoren
 
